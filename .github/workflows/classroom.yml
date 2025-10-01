@@ -1,0 +1,11 @@
+- name: hello string (exact)
+  id: hello-string
+  uses: classroom-resources/autograding-io-grader@v1
+  with:
+    test-name: "hello string (exact)"
+    setup-command: ""                 # 빌드 필요하면 여기에
+    command: "./main"                 # 프로그램 실행
+    expected-output: "Hello World!!!"    # 정확히 이 문자열이어야 통과
+    comparison-method: "exact"
+    timeout: 30
+    max-score: 10
